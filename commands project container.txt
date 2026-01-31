@@ -1,0 +1,6 @@
+docker container start squash
+http://localhost:8090/squash/login
+docker container stop squash
+
+tester
+testit
